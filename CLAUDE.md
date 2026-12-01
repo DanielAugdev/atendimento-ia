@@ -71,13 +71,12 @@ O projeto se inspira no vídeo "3 Projetos Que Eu Gostaria de Ver no GitHub de u
 
 Cada etapa segue o fluxo: planejamento → aprovação → implementação gradual → testes → revisão → registro e commit.
 
-### Etapa 0 — Estrutura e README (em andamento)
+### Etapa 0 — Estrutura e README (Finalizada)
 - **Objetivo:** repositório organizado e README que apresente o projeto.
-- **Feito:** repositório criado, clonado em `C:\dev\atendimento-ia`, `COMO_TRABALHAMOS.md` enviado ao GitHub.
-- **Falta:** escrever o `README.md`, confirmar o Extension Pack for Java e criar a estrutura inicial do projeto Java.
+- **Feito:** README inicial, .env no .gitignore, estrutura de pacotes (modelo e atendente) e Main rodando
 - **Modo:** Mentor.
 
-### Etapa 1 — Modelo do domínio
+### Etapa 1 — Modelo do domínio (Em andamento)
 - **Objetivo:** representar o atendimento em classes.
 - **Conteúdo:** `Cliente`, `Mensagem`, `Conversa` e enums (por exemplo, quem enviou a mensagem e o status da conversa).
 - **Você pratica:** classes, atributos, construtores, enum, encapsulamento.
