@@ -2,7 +2,7 @@
 
 Sistema de atendimento feito por inteligência artificial para clínicas, barbearias, restaurantes e outras empresas que atendem o público no dia a dia.
 
-> 🚧 **Projeto em desenvolvimento.** Este repositório está na fase inicial (Etapa 0: estrutura e documentação). As funcionalidades abaixo descrevem o objetivo da versão 1 e serão entregues etapa por etapa.
+> 🚧 **Projeto em desenvolvimento.** Este repositório está na fase inicial (Etapa 1: modelo do domínio). As funcionalidades abaixo descrevem o objetivo da versão 1 e serão entregues etapa por etapa.
 
 ## O problema
 
@@ -24,7 +24,7 @@ Um atendente virtual que responde os clientes com base nas informações reais d
 
 ## Status e roteiro
 
-- [ ] Etapa 0: estrutura do repositório e README *(em andamento)*
+- [x] Etapa 0: estrutura do repositório e README *(Finalizado)*
 - [ ] Etapa 1: modelo do domínio
 - [ ] Etapa 2: atendimento por palavras-chave (console)
 - [ ] Etapa 3: base de conhecimento
