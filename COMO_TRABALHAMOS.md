@@ -83,6 +83,7 @@ Registro aqui, a cada etapa concluída, o que fiz e aprendi.
 
 | Data | Etapa | Modo | O que fiz | O que aprendi | Dificuldade / onde travei |
 |---|---|---|---|---|---|
+| 01/12/2026 | 0 – Estrutura e README | Mentor (README em modo Desenvolvedor) | README inicial, `.env` no `.gitignore`, estrutura de pacotes (`modelo` e `atendente`) e `Main` rodando | `.gitignore`, pacotes e staging area | Nos enums|
 | | | | | | |
 | | | | | | |
 | | | | | | |
@@ -95,5 +96,7 @@ Registro aqui as decisões importantes e o motivo de cada uma.
 
 | Data | Decisão | Motivo | Alternativas consideradas |
 |---|---|---|---|
+| 01/12/2026 | Organizar o código em pacotes: `modelo`, `atendente` e a `Main` no pacote principal `atendimento` | Separar as classes que representam das que fazem, para facilitar encontrar os arquivos | Deixar todos os arquivos em uma pasta só |
+| 01/12/2026 | Ignorar arquivos `*.env` no Git desde a Etapa 0 | Se a chave da API for commitada, ela fica no histórico mesmo depois de apagada. Por isso, a regra precisa vir antes do arquivo existir | Adicionar a regra só na Etapa 5 |
 | | | | |
 | | | | |
